@@ -1,0 +1,29 @@
+
+<svg width="1000" height="12" viewBox="0 0 1000 12" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="beam">
+      <stop offset="0%" stop-color="#ff00cc" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ff79c6"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+
+  <rect width="1000" height="1" y="5.5" fill="#a855f7" opacity="0.25"/>
+
+  <rect width="180" height="5" y="3.5" rx="3"
+        fill="url(#beam)" filter="url(#glow)">
+    <animate attributeName="x"
+      from="-180" to="1000"
+      dur="3s" repeatCount="indefinite"/>
+  </rect>
+
+  <rect width="180" height="2" y="5" rx="2"
+        fill="url(#beam)">
+    <animate attributeName="x"
+      from="-180" to="1000"
+      dur="3s" repeatCount="indefinite"/>
+  </rect>
+</svg>
