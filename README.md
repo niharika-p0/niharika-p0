@@ -22,17 +22,11 @@
 
 
 ## 🐍 Watch My Contributions Come Alive!
-
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/niharika-p0/niharika-p0/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/niharika-p0/niharika-p0/output/github-snake.svg" />
-    <img alt="GitHub Contribution Snake Animation"
-      src="https://raw.githubusercontent.com/niharika-p0/niharika-p0/output/github-snake.svg" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </p>
+
+
 
 <div align="center">
     <img src="https://i.pinimg.com/736x/1b/96/24/1b9624129039dd502b1e068a6ee37cfd.jpg" width="33%" height="180">
@@ -40,9 +34,7 @@
     <img src="https://i.pinimg.com/736x/ce/db/5b/cedb5ba73eee14d8e958540a4cadaf7e.jpg" width="33%" height="180">
 </div>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
-</p>
+
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1000&color=FF79C6&center=true&vCenter=true&width=600&lines=Computer+Science+Engineering+Student;Exploring+AI+%26+Machine+Learning;Building+Things+That+Matter;Learning+Something+New+Every+Day" />
