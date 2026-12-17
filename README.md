@@ -34,6 +34,13 @@
   </picture>
 </p>
 
+<div align="center">
+    <img src="https://i.pinimg.com/736x/1b/96/24/1b9624129039dd502b1e068a6ee37cfd.jpg" width="33%" height="180">
+    <img src="https://i.pinimg.com/736x/20/db/a1/20dba1d954994f8571c0fa6deaec9f46.jpg" width="33%" height="180">
+    <img src="https://i.pinimg.com/736x/ce/db/5b/cedb5ba73eee14d8e958540a4cadaf7e.jpg" width="33%" height="180">
+</div>
+
+
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1000&color=FF79C6&center=true&vCenter=true&width=600&lines=Computer+Science+Engineering+Student;Exploring+AI+%26+Machine+Learning;Building+Things+That+Matter;Learning+Something+New+Every+Day" />
@@ -56,8 +63,6 @@
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=niharika-p0&limit=5&theme=rose&combine_all_yearly_contributions=true)
 
----
-[![](https://komarev.com/ghpvc/?username=niharika-p0&icon=9&color=8)](https://visitcount.itsvg.in) 
 
 
 
