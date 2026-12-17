@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="./full-scanner.svg" width="100%" alt="Full Page Scanner">
-</p>
 
 <div align="center">
 
